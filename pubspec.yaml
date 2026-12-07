@@ -1,0 +1,63 @@
+name: gold_shop_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  pdf: ^3.13.1
+  printing: ^5.15.1
+  file_saver: ^0.7.0
+
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  sqflite_common_ffi_web: ^0.4.5
+  url_launcher: ^6.3.3
+  # Local copy with Android build fixes (new Gradle namespace + Kotlin smart-cast).
+  thermal_printer:
+    path: packages/thermal_printer
+  flutter_esc_pos_utils: ^1.0.1
+  image: ^4.12.0
+  permission_handler: ^13.0.2
+  crypto: ^3.0.0
+  barcode: ^2.2.9
+  file_picker: 10.3.8
+  mobile_scanner: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.5
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/ags_logo_transparent.png
+    - assets/images/ags_header_exact.png
+    - assets/images/ags_estimation_template.png
+    - assets/images/ags_login_brand_panel.png
+    - assets/images/ags_gold_logo_ultra_hd.png
+    - assets/images/ags_gold_logo_small.png
+    - assets/images/ags_tamil_name.png
+    - assets/images/ags_title.png
+    - assets/images/ags_logo_gold_original.png
+    - assets/images/ags_tamil_jewellers.png
+    - assets/images/ags_tamil_address.png
+    - assets/images/ags_ui/
+    - assets/fonts/NotoSans-Regular.ttf
+    - assets/fonts/NotoSans-Bold.ttf
+    - assets/fonts/NotoSansTamil-Regular.ttf
+    - assets/fonts/NotoSansTamil-Bold.ttf
+
